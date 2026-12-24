@@ -1,6 +1,6 @@
 # 热门电视剧与短剧看点剧情解析专题库
 
-> 精选热播国产剧、热门短剧、高分电影、韩剧美剧与新番动漫全集看点、大结局深度解析与演员表。（自动同步更新于 **2026-12-24**）
+> 精选热播国产剧、热门短剧、高分电影、韩剧美剧与新番动漫全集看点、大结局深度解析与演员表。（自动同步更新于 **2026-12-25**）
 
 - 在线网页版直达：**[https://kkaaas.github.io/hot-drama-guide/](https://kkaaas.github.io/hot-drama-guide/)**
 - 最新收录与新站导航：**[https://kkaaas.github.io/hot-drama-guide/latest.html](https://kkaaas.github.io/hot-drama-guide/latest.html)**
@@ -68,11 +68,11 @@
 - [吻戏视频别只看尺度，声音才是试金石（2026剧情看点梳理）](https://vayydmr.cn/p-46679-E590BBE6888FE8A786E9A291.html)
 - [一级片在线播放是什么（2026剧情看点梳理）](http://zhishi.puzhixinxi.xin/p-2514-f3-E4B880E7BAA7E78987E59CA8E7BABFE692ADE694BE.html)
 - [免费电影电视剧网站常见使用疑问与解决方案](http://tv.hpikvi.cn/p-102740-f2-E5858DE8B4B9E79C8BE794B5E8A786E589A7E79A84E794B5E5BDB1E79A84E7BD91E7AB99E5B8B8E8A781E997AEE9A298.html)
-- [天才女友剧情简介：那不勒斯四部曲的阶级突围](http://tv.sxntmg.cn/p-141894-E5A4A9E6898DE5A5B3E58F8BE589A7E68385E7AE80E4BB8B.html)
+- [九门免费观看2026：影视资源获取的常见误区与真实路径](http://tv.sxntmg.cn/p-96333-E4B99DE997A8E5858DE8B4B9E8A782E79C8B2026.html)
 - [消失的子弹全剧情解析：这部悬疑片到底藏了什么猫腻](http://tv.ucibwv.cn/p-97461-E6B688E5A4B1E79A84E5AD90E5BCB9E585A8E589A7E68385E8A7A3E69E90.html)
 - [功夫女足版本与渠道筛选避坑指南](http://tv.vtvvkd.cn/p-108912-f2-E58A9FE5A4ABE5A5B3E8B6B3E585A8E99B86E5AE8CE695B4E78988E9AB98E6B885E79C8BE782B9E695B4E79086.html)
 - [XEZWRM影视追剧专题首页](http://tv.xezwrm.cn/)
-- [JQVPRE影视追剧专题首页](http://tv.jqvpre.cn/)
+- [年会不能停2全集在哪看？合法渠道与高清资源获取指南](http://tv.jqvpre.cn/p-89884-E5B9B4E4BC9AE4B88DE883BDE5819C2E585A8E99B86E593AAE9878CE79C8B.html)
 - [想你了全集同类推荐：类似题材与更优质剧集对比](http://tv.edatyu.cn/p-106799-f2-E683B3E4BDA0E4BA86E585A8E99B86E9AB98E6B885E5858DE8B4B9E79C8BE5908CE7B1BBE68EA8E88D90.html)
 - [短剧男频十大巅峰之作同类推荐与横向对比分析：如何选到适合自己的作品](http://tv.xmysed.cn/p-108379-f2-E79FADE589A7E794B7E9A291E58D81E5A4A7E5B785E5B3B0E4B98BE4BD9CE5908CE7B1BBE68EA8E88D90.html)
 - [悬疑反转短剧口碑评价演变：从火爆到争议的行业观察](http://tv.pkwtfy.cn/p-108354-f2-E682ACE79691E58F8DE8BDACE79FADE589A7E68EA8E88D90E59CA8E7BABFE8A782E79C8BE58FA3E7A291E8AF84E4BBB7.html)
