@@ -36,6 +36,9 @@
 - [功夫女足战术体系深度拆解：硬实力与软实力的平衡艺术](https://kkaaas.github.io/hot-drama-guide/p-328463.html) — [原文直达](http://tv.jqvpre.cn/p-139730-E58A9FE5A4ABE5A5B3E8B6B3E68898E69CAFE58886E69E90.html)
 - [误读功夫女足亚洲杯：技术流与体能流的真实博弈](https://kkaaas.github.io/hot-drama-guide/p-328094.html) — [原文直达](http://tv.ysaxgb.cn/p-140323-E58A9FE5A4ABE5A5B3E8B6B3E4BA9AE6B4B2E69DAF.html)
 - [功夫女足票房全球总票房：揭秘这部华语体育片的市场表现与口碑走向](https://kkaaas.github.io/hot-drama-guide/p-324569.html) — [原文直达](https://yhkcqvs.cn/p-132227-E58A9FE5A4ABE5A5B3E8B6B3E7A5A8E688BFE585A8E79083E680BBE7A5A8E688BF.html)
+- [《异国日记》动漫到漫画哪里？完整改编进度与原著对照解析](https://kkaaas.github.io/hot-drama-guide/p-338865.html) — [原文直达](https://bbzbq.cn/p-157201-E5BC82E59BBDE697A5E8AEB0E58AA8E6BCABE588B0E6BCABE794BBE593AAE9878C.html)
+- [诡秘之主在哪里看免费：合法渠道与资源获取指南](https://kkaaas.github.io/hot-drama-guide/p-338785.html) — [原文直达](https://ebnddax.cn/p-156229-E8AFA1E7A798E4B98BE4B8BBE59CA8E593AAE9878CE79C8BE5858DE8B4B9.html)
+- [库比蒂诺第一季到底更新到第几集？真实播出进度与同类剧集对比](https://kkaaas.github.io/hot-drama-guide/p-338497.html) — [原文直达](http://zhishi.puzhixinxi.xin/p-156809-E5BA93E6AF94E89282E8AFBAE7ACACE4B880E5ADA3E69BB4E696B0E588B0E7ACACE587A0E99B86E4BA86.html)
 - [《后会友期》大电影：从概念到落地的行业复盘](https://kkaaas.github.io/hot-drama-guide/p-337787.html) — [原文直达](https://zohpjtj.cn/p-155283-E5908EE4BC9AE58F8BE69C9FE5A4A7E794B5E5BDB1.html)
 - [《镀金时代》第四季：流媒体博弈下的历史剧生存困局与突围](https://kkaaas.github.io/hot-drama-guide/p-337205.html) — [原文直达](http://tv.ucibwv.cn/p-150708-E99580E98791E697B6E4BBA3E7ACACE59B9BE5ADA3E794B5E8A786E589A7.html)
 - [看不见的客人完整版电影：悬疑剧本翻拍与原版深度解析](https://kkaaas.github.io/hot-drama-guide/p-336990.html) — [原文直达](http://tv.xiaoguanggao.cn/p-152949-E79C8BE4B88DE8A781E79A84E5AEA2E4BABAE5AE8CE695B4E78988E794B5E5BDB1.html)
@@ -45,9 +48,6 @@
 - [《这个杀手不太冷》法国原版电影：冷面杀手的情感孤岛与真实人性剖析](https://kkaaas.github.io/hot-drama-guide/p-334287.html) — [原文直达](http://tv.xiaoguanggao.cn/p-148846-E8BF99E4B8AAE69D80E6898BE4B88DE5A4AAE586B7E6B395E59BBDE794B5E5BDB1.html)
 - [欢迎来龙餐馆背景：我以为是新剧开场，结果是老字号的生存图景](https://kkaaas.github.io/hot-drama-guide/p-328955.html) — [原文直达](http://tv.sxntmg.cn/p-141288-E6ACA2E8BF8EE69DA5E9BE99E9A490E9A686E8838CE699AF.html)
 - [新聊斋陆判：重拍经典为何难逃口碑滑铁卢](https://kkaaas.github.io/hot-drama-guide/p-328878.html) — [原文直达](http://tv.ucibwv.cn/p-141285-E696B0E8818AE6968BE99986E588A4.html)
-- [《电锯惊魂7》真实上映时间与系列走向的深度复盘](https://kkaaas.github.io/hot-drama-guide/p-328303.html) — [原文直达](http://tv.sxntmg.cn/p-140940-E794B5E994AFE6838AE9AD827.html)
-- [粤语电影《非份之罪》线上观看全指南：资源、平台与观影体验对比](https://kkaaas.github.io/hot-drama-guide/p-328302.html) — [原文直达](http://tv.sxntmg.cn/p-140944-E99D9EE4BBBDE4B98BE7BDAAE7B2A4E8AFADE7BABFE4B88AE79C8B.html)
-- [电锯惊魂11：十年沉淀后的血腥回归与系列走向](https://kkaaas.github.io/hot-drama-guide/p-328301.html) — [原文直达](http://tv.xiaoguanggao.cn/p-140941-E794B5E994AFE6838AE9AD8211.html)
 
 ## 全网合作新站与专题索引
 
@@ -64,8 +64,8 @@
 - [我要操死你对比：一句台词的失控与克制](https://um1h7w.cn/p-65474-f0-E68891E8A681E6938DE6ADBBE4BDA0.html)
 - [被窝电影攻略：不同观影方式怎么选](https://qqsyzy.cn/play/110172/1/2.html)
 - [女秘书是什么：别只看称呼（2026口碑与结局解析）](https://tkpvymr.cn/p-24647-f0-E5A5B3E7A798E4B9A6.html)
-- [jk女孩是什么：别只看裙子（2026剧情看点梳理）](https://pxegoda.cn/p-15757-f3-jkE5A5B3E5ADA9.html)
 - [老公用力操我是什么？先厘清意思与边界](https://qqsyzy.cn/play/106206/5/16.html)
+- [jk女孩是什么：别只看裙子（2026剧情看点梳理）](https://pxegoda.cn/p-15757-f3-jkE5A5B3E5ADA9.html)
 - [一级性生活是什么？先把概念说清楚](https://qqsyzy.cn/play/119380/3/38.html)
 - [免费电影电视剧网站常见使用疑问与解决方案](http://tv.hpikvi.cn/p-102740-f2-E5858DE8B4B9E79C8BE794B5E8A786E589A7E79A84E794B5E5BDB1E79A84E7BD91E7AB99E5B8B8E8A781E997AEE9A298.html)
 - [青春共体第一季第几集高能 综艺口碑与观众期待值深度复盘](http://tv.sxntmg.cn/p-150707-E99D92E698A5E585B1E4BD93E7ACACE4B880E5ADA3E7ACACE587A0E99B86E9AB98E883BD.html)
