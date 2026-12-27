@@ -9,10 +9,12 @@
 ## 精选专题目录
 
 - [假如复联5有导演剪辑版会怎么样：叙事冗余与节奏重构](https://kkaaas.github.io/hot-drama-guide/p-343060.html) — [原文直达](https://bbzbq.cn/p-161662-E58187E5A682E5A48DE881945E69C89E5AFBCE6BC94E589AAE8BE91E78988E4BC9AE6808EE4B988E6A0B7.html)
+- [假如复联5有导演剪辑版 结局解析是什么：漫威十年规划的终局与备选结局的真实考量](https://kkaaas.github.io/hot-drama-guide/p-343361.html) — [原文直达](https://uyblrf24.cn/p-163208-E58187E5A682E5A48DE881945E69C89E5AFBCE6BC94E589AAE8BE91E78988E7BB93E5B180E8A7A3E69E90E698AFE4BB80E4B988.html)
 - [假如复联5有导演剪辑版是什么意思：漫威十年产业链的终极版权博弈](https://kkaaas.github.io/hot-drama-guide/p-343185.html) — [原文直达](https://pupici.cn/p-161663-E58187E5A682E5A48DE881945E69C89E5AFBCE6BC94E589AAE8BE91E78988E698AFE4BB80E4B988E6848FE6809D.html)
 - [影视飓风最长的一期视频：深度解析《时间》背后的制作逻辑](https://kkaaas.github.io/hot-drama-guide/p-339555.html) — [原文直达](https://tkpvymr.cn/p-157335-E5BDB1E8A786E9A393E9A38EE69C80E995BFE79A84E4B880E69C9FE8A786E9A291.html)
 - [影视飓风最长的一期是哪一期？实测数据揭秘巅峰之作](https://kkaaas.github.io/hot-drama-guide/p-339347.html) — [原文直达](https://mwowirp.cn/p-157334-E5BDB1E8A786E9A393E9A38EE69C80E995BFE79A84E4B880E69C9FE698AFE593AAE4B880E69C9F.html)
 - [影视飓风最长的一期是什么时候？实测数据与制作逻辑解析](https://kkaaas.github.io/hot-drama-guide/p-339346.html) — [原文直达](https://mwowirp.cn/p-157336-E5BDB1E8A786E9A393E9A38EE69C80E995BFE79A84E4B880E69C9FE698AFE4BB80E4B988E697B6E58099.html)
+- [假如复联5有导演剪辑版演员表：漫威十年人员变动的真实缩影与未来走向](https://kkaaas.github.io/hot-drama-guide/p-343360.html) — [原文直达](https://uyblrf24.cn/p-163207-E58187E5A682E5A48DE881945E69C89E5AFBCE6BC94E589AAE8BE91E78988E6BC94E59198E8A1A8.html)
 - [韩剧信号续作会烂尾吗 结局解析视频真实评测与避坑指南](https://kkaaas.github.io/hot-drama-guide/p-334292.html) — [原文直达](http://tv.jqvpre.cn/p-150185-E99FA9E589A7E4BFA1E58FB7E7BBADE4BD9CE4BC9AE78382E5B0BEE59097E7BB93E5B180E8A7A3E69E90E8A786E9A291.html)
 - [剧版《哈利波特》改编能否成功？核心结局解析与视频热议点](https://kkaaas.github.io/hot-drama-guide/p-336877.html) — [原文直达](https://vayydmr.cn/p-152518-E589A7E78988E59388E588A9E6B3A2E789B9E694B9E7BC96E883BDE68890E58A9FE59097E7BB93E5B180E8A7A3E69E90E8A786E9A291.html)
 - [剧版《哈利波特》前两集速评：老粉新看的设定与视觉冲击差异](https://kkaaas.github.io/hot-drama-guide/p-339568.html) — [原文直达](https://chbxsjs.cn/p-157763-E589A7E78988E59388E588A9E6B3A2E789B9E5898DE4B8A4E99B86E9809FE8AF84E8A786E9A291.html)
@@ -22,7 +24,9 @@
 - [《守护解放西》热播背后：真实三角恋视角下的抓马剧本解析](https://kkaaas.github.io/hot-drama-guide/p-336562.html) — [原文直达](http://tv.srxdl.cn/p-152141-E5AE88E68AA4E8A7A3E694BEE8A5BFE78EB0E68A93E9A9ACE4B889E8A792E6818BE79A84E794B5E5BDB1.html)
 - [剧版哈利波特的人物设计之所以好，是因为它敢于‘去魔法化’处理成长烦恼](https://kkaaas.github.io/hot-drama-guide/p-340944.html) — [原文直达](https://fglotwq.cn/p-159479-E589A7E78988E59388E588A9E79A84E4BABAE789A9E8AEBEE8AEA1E5A5BDE59CA8E593AAE9878CE5958A.html)
 - [剧版哈利的人物设计好在哪里？剧集与电影版的美学与性格差异解析](https://kkaaas.github.io/hot-drama-guide/p-340482.html) — [原文直达](https://buychyi.cn/p-159480-E589A7E78988E59388E588A9E79A84E4BABAE789A9E8AEBEE8AEA1E5A5BDE59CA8E593AAE9878C.html)
+- [假如复联5有导演剪辑版什么时候上映](https://kkaaas.github.io/hot-drama-guide/p-343358.html) — [原文直达](https://qqsyzy.cn/p-163205-E58187E5A682E5A48DE881945E69C89E5AFBCE6BC94E589AAE8BE91E78988E4BB80E4B988E697B6E58099E4B88AE698A0.html)
 - [剧版《哈利波特》首播口碑如何？观众与评论的真实分歧点](https://kkaaas.github.io/hot-drama-guide/p-337012.html) — [原文直达](http://tv.ucibwv.cn/p-153443-E589A7E78988E59388E588A9E6B3A2E789B9E9A696E692ADE5A5BDE79C8BE59097E4B8BAE4BB80E4B988.html)
+- [战狼2演员表介绍：吴京领衔深度解析与同类作品对比](https://kkaaas.github.io/hot-drama-guide/p-343349.html) — [原文直达](https://pupici.cn/p-163022-E68898E78BBC2E6BC94E59198E8A1A8E4BB8BE7BB8D.html)
 - [《人生来点甜》电影介绍：剧情梗概与观影感受](https://kkaaas.github.io/hot-drama-guide/p-343178.html) — [原文直达](https://pupici.cn/p-161692-E4BABAE7949FE69DA5E782B9E7949CE794B5E5BDB1E4BB8BE7BB8DE589A7E68385.html)
 - [欢迎来龙餐馆结局解析：这部港片为何让观众拍案叫绝](https://kkaaas.github.io/hot-drama-guide/p-340169.html) — [原文直达](https://yhkcqvs.cn/p-159076-E6ACA2E8BF8EE69DA5E9BE99E9A490E9A686E7BB93E5B180E698AFE4BB80E4B988.html)
 - [《这个杀手不太冷》演员阵容深度复盘：从勒内到让娜的真实配置](https://kkaaas.github.io/hot-drama-guide/p-340065.html) — [原文直达](https://suonuese.cn/p-158312-E8BF99E4B8AAE69D80E6898BE4B88DE5A4AAE586B7E6BC94E59198E8A1A8.html)
@@ -44,10 +48,6 @@
 - [剧版《哈利波特》改编能成功吗？知乎热议背后的真实制作困境与行业经验](https://kkaaas.github.io/hot-drama-guide/p-336879.html) — [原文直达](https://vayydmr.cn/p-152516-E589A7E78988E59388E588A9E6B3A2E789B9E694B9E7BC96E883BDE68890E58A9FE59097E79FA5E4B98E.html)
 - [功夫女足豆瓣评分多少？真实数据与同类作品对比解析](https://kkaaas.github.io/hot-drama-guide/p-336988.html) — [原文直达](http://tv.jqvpre.cn/p-152947-E58A9FE5A4ABE5A5B3E8B6B3E8B186E793A3E8AF84E58886E5A49AE5B091.html)
 - [罗素兄弟谈《复联6》：漫威‘黄金时代’的终结与新导演时代的开启](https://kkaaas.github.io/hot-drama-guide/p-334218.html) — [原文直达](http://tv.xgobab.cn/p-150171-E7BD97E7B4A0E58584E5BC9FE8B088E5A48DE881946E794B5E5BDB1.html)
-- [揭秘《剧版哈利波特幕后花絮视频》：特效工艺与演员塑造的真实细节](https://kkaaas.github.io/hot-drama-guide/p-333828.html) — [原文直达](http://tv.srxdl.cn/p-149567-E589A7E78988E59388E588A9E6B3A2E789B9E5B995E5908EE88AB1E7B5AEE8A786E9A291.html)
-- [剧版《哈利波特》幕后花絮有哪些：剧集版与电影版的本质区别](https://kkaaas.github.io/hot-drama-guide/p-333827.html) — [原文直达](http://tv.srxdl.cn/p-149569-E589A7E78988E59388E588A9E6B3A2E789B9E5B995E5908EE88AB1E7B5AEE69C89E593AAE4BA9B.html)
-- [剧版哈利波特幕后花絮完整版：那些被遗忘的拍摄细节与创作真相](https://kkaaas.github.io/hot-drama-guide/p-333826.html) — [原文直达](http://tv.ysaxgb.cn/p-149568-E589A7E78988E59388E588A9E6B3A2E789B9E5B995E5908EE88AB1E7B5AEE5AE8CE695B4E78988.html)
-- [功夫女足战术体系深度拆解：硬实力与软实力的平衡艺术](https://kkaaas.github.io/hot-drama-guide/p-328463.html) — [原文直达](http://tv.jqvpre.cn/p-139730-E58A9FE5A4ABE5A5B3E8B6B3E68898E69CAFE58886E69E90.html)
 
 ## 全网合作新站与专题索引
 
