@@ -16,6 +16,7 @@
 - [影视飓风最长的一期是什么时候？实测数据与制作逻辑解析](https://kkaaas.github.io/hot-drama-guide/p-339346.html) — [原文直达](https://mwowirp.cn/p-157336-E5BDB1E8A786E9A393E9A38EE69C80E995BFE79A84E4B880E69C9FE698AFE4BB80E4B988E697B6E58099.html)
 - [假如复联5有导演剪辑版演员表：漫威十年人员变动的真实缩影与未来走向](https://kkaaas.github.io/hot-drama-guide/p-343360.html) — [原文直达](https://uyblrf24.cn/p-163207-E58187E5A682E5A48DE881945E69C89E5AFBCE6BC94E589AAE8BE91E78988E6BC94E59198E8A1A8.html)
 - [韩剧信号续作会烂尾吗 结局解析视频真实评测与避坑指南](https://kkaaas.github.io/hot-drama-guide/p-334292.html) — [原文直达](http://tv.jqvpre.cn/p-150185-E99FA9E589A7E4BFA1E58FB7E7BBADE4BD9CE4BC9AE78382E5B0BEE59097E7BB93E5B180E8A7A3E69E90E8A786E9A291.html)
+- [假如复联5有导演剪辑版结局解析：漫威电影宇宙的终局与备选方案](https://kkaaas.github.io/hot-drama-guide/p-343379.html) — [原文直达](https://snlkjfh.cn/p-164136-E58187E5A682E5A48DE881945E69C89E5AFBCE6BC94E589AAE8BE91E78988E7BB93E5B180E8A7A3E69E90.html)
 - [剧版《哈利波特》改编能否成功？核心结局解析与视频热议点](https://kkaaas.github.io/hot-drama-guide/p-336877.html) — [原文直达](https://vayydmr.cn/p-152518-E589A7E78988E59388E588A9E6B3A2E789B9E694B9E7BC96E883BDE68890E58A9FE59097E7BB93E5B180E8A7A3E69E90E8A786E9A291.html)
 - [剧版《哈利波特》前两集速评：老粉新看的设定与视觉冲击差异](https://kkaaas.github.io/hot-drama-guide/p-339568.html) — [原文直达](https://chbxsjs.cn/p-157763-E589A7E78988E59388E588A9E6B3A2E789B9E5898DE4B8A4E99B86E9809FE8AF84E8A786E9A291.html)
 - [剧版哈利波特前两集速评：新老巫师的视觉错位与选角争议](https://kkaaas.github.io/hot-drama-guide/p-339521.html) — [原文直达](http://zhishi.puzhixinxi.xin/p-157764-E589A7E78988E59388E588A9E6B3A2E789B9E5898DE4B8A4E99B86E9809FE8AF84E698AFE4BB80E4B988.html)
@@ -47,7 +48,6 @@
 - [剧版《哈利波特》改编：为什么它能成功的关键因素](https://kkaaas.github.io/hot-drama-guide/p-336941.html) — [原文直达](https://ebnddax.cn/p-152517-E589A7E78988E59388E588A9E6B3A2E789B9E694B9E7BC96E883BDE68890E58A9FE59097E4B8BAE4BB80E4B988.html)
 - [剧版《哈利波特》改编能成功吗？知乎热议背后的真实制作困境与行业经验](https://kkaaas.github.io/hot-drama-guide/p-336879.html) — [原文直达](https://vayydmr.cn/p-152516-E589A7E78988E59388E588A9E6B3A2E789B9E694B9E7BC96E883BDE68890E58A9FE59097E79FA5E4B98E.html)
 - [功夫女足豆瓣评分多少？真实数据与同类作品对比解析](https://kkaaas.github.io/hot-drama-guide/p-336988.html) — [原文直达](http://tv.jqvpre.cn/p-152947-E58A9FE5A4ABE5A5B3E8B6B3E8B186E793A3E8AF84E58886E5A49AE5B091.html)
-- [罗素兄弟谈《复联6》：漫威‘黄金时代’的终结与新导演时代的开启](https://kkaaas.github.io/hot-drama-guide/p-334218.html) — [原文直达](http://tv.xgobab.cn/p-150171-E7BD97E7B4A0E58584E5BC9FE8B088E5A48DE881946E794B5E5BDB1.html)
 
 ## 全网合作新站与专题索引
 
@@ -66,7 +66,7 @@
 - [被窝电影攻略：不同观影方式怎么选](https://qqsyzy.cn/play/110172/1/2.html)
 - [jk女孩是什么：别只看裙子（2026剧情看点梳理）](https://pxegoda.cn/p-15757-f3-jkE5A5B3E5ADA9.html)
 - [一级性生活是什么？先把概念说清楚](https://qqsyzy.cn/play/119380/3/38.html)
-- [女秘书是什么：别只看称呼（2026口碑与结局解析）](https://tkpvymr.cn/p-24647-f0-E5A5B3E7A798E4B9A6.html)
+- [[2026]三姐妹互换避坑：别只看噱头（2027高清亮点盘点）](https://vayydmr.cn/p-6688-f0-E4B889E5A790E5A6B9E4BA92E68DA2.html)
 - [免费电影电视剧网站常见使用疑问与解决方案](http://tv.hpikvi.cn/p-102740-f2-E5858DE8B4B9E79C8BE794B5E8A786E589A7E79A84E794B5E5BDB1E79A84E7BD91E7AB99E5B8B8E8A781E997AEE9A298.html)
 - [青春共体第一季第几集高能 综艺口碑与观众期待值深度复盘](http://tv.sxntmg.cn/p-150707-E99D92E698A5E585B1E4BD93E7ACACE4B880E5ADA3E7ACACE587A0E99B86E9AB98E883BD.html)
 - [豆瓣高分悬疑剧单：2023-2024年度避坑指南与必看榜单](http://tv.ucibwv.cn/p-147599-E8B186E793A3E9AB98E58886E682ACE79691E589A7E58D95.html)
