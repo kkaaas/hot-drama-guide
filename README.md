@@ -27,6 +27,7 @@
 - [剧版哈利的人物设计好在哪里？剧集与电影版的美学与性格差异解析](https://kkaaas.github.io/hot-drama-guide/p-340482.html) — [原文直达](https://buychyi.cn/p-159480-E589A7E78988E59388E588A9E79A84E4BABAE789A9E8AEBEE8AEA1E5A5BDE59CA8E593AAE9878C.html)
 - [假如复联5有导演剪辑版什么时候上映](https://kkaaas.github.io/hot-drama-guide/p-343358.html) — [原文直达](https://qqsyzy.cn/p-163205-E58187E5A682E5A48DE881945E69C89E5AFBCE6BC94E589AAE8BE91E78988E4BB80E4B988E697B6E58099E4B88AE698A0.html)
 - [剧版《哈利波特》首播口碑如何？观众与评论的真实分歧点](https://kkaaas.github.io/hot-drama-guide/p-337012.html) — [原文直达](http://tv.ucibwv.cn/p-153443-E589A7E78988E59388E588A9E6B3A2E789B9E9A696E692ADE5A5BDE79C8BE59097E4B8BAE4BB80E4B988.html)
+- [《艾米丽在巴黎》第六季演员阵容全解析：新老角色变动与剧集走向预测](https://kkaaas.github.io/hot-drama-guide/p-345573.html) — [原文直达](https://um1h7w.cn/p-165599-E889BEE7B1B3E4B8BDE59CA8E5B7B4E9BB8EE7ACACE585ADE5ADA3E6BC94E59198E8A1A8.html)
 - [战狼2演员表介绍：吴京领衔深度解析与同类作品对比](https://kkaaas.github.io/hot-drama-guide/p-343349.html) — [原文直达](https://pupici.cn/p-163022-E68898E78BBC2E6BC94E59198E8A1A8E4BB8BE7BB8D.html)
 - [《人生来点甜》电影介绍：剧情梗概与观影感受](https://kkaaas.github.io/hot-drama-guide/p-343178.html) — [原文直达](https://pupici.cn/p-161692-E4BABAE7949FE69DA5E782B9E7949CE794B5E5BDB1E4BB8BE7BB8DE589A7E68385.html)
 - [欢迎来龙餐馆结局解析：这部港片为何让观众拍案叫绝](https://kkaaas.github.io/hot-drama-guide/p-340169.html) — [原文直达](https://yhkcqvs.cn/p-159076-E6ACA2E8BF8EE69DA5E9BE99E9A490E9A686E7BB93E5B180E698AFE4BB80E4B988.html)
@@ -47,7 +48,6 @@
 - [剧版哈利的人物设计好在哪里呢？从少年到英雄的蜕变](https://kkaaas.github.io/hot-drama-guide/p-340320.html) — [原文直达](https://buychyi.cn/p-159288-E589A7E78988E59388E588A9E79A84E4BABAE789A9E8AEBEE8AEA1E5A5BDE59CA8E593AAE9878CE591A2.html)
 - [剧版《哈利波特》改编：为什么它能成功的关键因素](https://kkaaas.github.io/hot-drama-guide/p-336941.html) — [原文直达](https://ebnddax.cn/p-152517-E589A7E78988E59388E588A9E6B3A2E789B9E694B9E7BC96E883BDE68890E58A9FE59097E4B8BAE4BB80E4B988.html)
 - [剧版《哈利波特》改编能成功吗？知乎热议背后的真实制作困境与行业经验](https://kkaaas.github.io/hot-drama-guide/p-336879.html) — [原文直达](https://vayydmr.cn/p-152516-E589A7E78988E59388E588A9E6B3A2E789B9E694B9E7BC96E883BDE68890E58A9FE59097E79FA5E4B98E.html)
-- [功夫女足豆瓣评分多少？真实数据与同类作品对比解析](https://kkaaas.github.io/hot-drama-guide/p-336988.html) — [原文直达](http://tv.jqvpre.cn/p-152947-E58A9FE5A4ABE5A5B3E8B6B3E8B186E793A3E8AF84E58886E5A49AE5B091.html)
 
 ## 全网合作新站与专题索引
 
