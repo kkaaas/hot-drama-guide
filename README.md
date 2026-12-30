@@ -35,6 +35,7 @@
 - [贾冰版烧烤牛肉来了是什么电影？揭秘这句网梗背后的真实出处](https://kkaaas.github.io/hot-drama-guide/p-349394.html) — [原文直达](https://mwowirp.cn/p-170523-E8B4BEE586B0E78988E783A7E783A4E7899BE88289E69DA5E4BA86E698AFE4BB80E4B988E794B5E5BDB1.html)
 - [假如复联5有导演剪辑版什么时候上映](https://kkaaas.github.io/hot-drama-guide/p-343358.html) — [原文直达](https://qqsyzy.cn/p-163205-E58187E5A682E5A48DE881945E69C89E5AFBCE6BC94E589AAE8BE91E78988E4BB80E4B988E697B6E58099E4B88AE698A0.html)
 - [剧版《哈利波特》首播口碑如何？观众与评论的真实分歧点](https://kkaaas.github.io/hot-drama-guide/p-337012.html) — [原文直达](http://tv.ucibwv.cn/p-153443-E589A7E78988E59388E588A9E6B3A2E789B9E9A696E692ADE5A5BDE79C8BE59097E4B8BAE4BB80E4B988.html)
+- [梦响年代结局是什么？看完大结局才发现被剧名骗了](https://kkaaas.github.io/hot-drama-guide/p-350981.html) — [原文直达](https://ebnddax.cn/p-172143-E6A2A6E5938DE5B9B4E4BBA3E7BB93E5B180E698AFE4BB80E4B988.html)
 - [战狼20欧少女全集结局在线看高清视频：真实资源渠道与避坑指南](https://kkaaas.github.io/hot-drama-guide/p-349866.html) — [原文直达](https://snlkjfh.cn/p-171053-E68898E78BBC20E6ACA7E5B091E5A5B3E585A8E99B86E7BB93E5B180E59CA8E7BABFE79C8BE9AB98E6B885E8A786E9A291.html)
 - [蜘蛛侠崭新之日演员表：汤姆·赫兰德回归与阵容解析](https://kkaaas.github.io/hot-drama-guide/p-346574.html) — [原文直达](https://bbzbq.cn/p-167687-E89C98E89B9BE4BEA0E5B4ADE696B0E4B98BE697A5E6BC94E59198E8A1A8.html)
 - [误读「克里夫·布斯的惊险再冒险剧情」：从配角高光到叙事陷阱](https://kkaaas.github.io/hot-drama-guide/p-346455.html) — [原文直达](https://mwowirp.cn/p-166881-E5858BE9878CE5A4ABE5B883E696AFE79A84E6838AE999A9E5868DE58692E999A9E589A7E68385.html)
@@ -47,7 +48,6 @@
 - [星际穿越](https://kkaaas.github.io/hot-drama-guide/p-337006.html) — [原文直达](http://tv.srxdl.cn/p-153395-E6989FE99985E7A9BFE8B68AE7BB93E5B180E8A7A3E69E90E5AE8CE695B4E78988.html)
 - [绝望写手第五季结局解析：剧情走向与观众争议深度复盘](https://kkaaas.github.io/hot-drama-guide/p-336308.html) — [原文直达](http://tv.sxntmg.cn/p-150703-E7BB9DE69C9BE58699E6898BE7ACACE4BA94E5ADA3E7BB93E5B180E8A7A3E69E90.html)
 - [幻视任务大结局：揭秘该剧真实结局与观众争议背后的制作真相](https://kkaaas.github.io/hot-drama-guide/p-336307.html) — [原文直达](http://tv.sxntmg.cn/p-150705-E5B9BBE8A786E4BBBBE58AA1E5A4A7E7BB93E5B180.html)
-- [《绝望写手》第五季结局解析：剧情走向与角色命运深度复盘](https://kkaaas.github.io/hot-drama-guide/p-335294.html) — [原文直达](http://tv.ucibwv.cn/p-150702-E7BB9DE69C9BE58699E6898BE7ACACE4BA94E5ADA3E7BB93E5B180E8A7A3E69E90E698AFE4BB80E4B988.html)
 
 ## 全网合作新站与专题索引
 
