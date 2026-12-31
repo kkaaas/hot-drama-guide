@@ -1,6 +1,6 @@
 # 热门电视剧与短剧看点剧情解析专题库
 
-> 精选热播国产剧、热门短剧、高分电影、韩剧美剧与新番动漫全集看点、大结局深度解析与演员表。（自动同步更新于 **2026-12-31**）
+> 精选热播国产剧、热门短剧、高分电影、韩剧美剧与新番动漫全集看点、大结局深度解析与演员表。（自动同步更新于 **2027-01-01**）
 
 - 在线网页版直达：**[https://kkaaas.github.io/hot-drama-guide/](https://kkaaas.github.io/hot-drama-guide/)**
 - 最新收录与新站导航：**[https://kkaaas.github.io/hot-drama-guide/latest.html](https://kkaaas.github.io/hot-drama-guide/latest.html)**
@@ -16,6 +16,7 @@
 - [怎么看剧版哈利波特的主角塑造 结局解析分析：从童年到成年的跨越与遗憾](https://kkaaas.github.io/hot-drama-guide/p-346432.html) — [原文直达](https://zohpjtj.cn/p-166872-E6808EE4B988E79C8BE589A7E78988E59388E588A9E6B3A2E789B9E79A84E4B8BBE8A792E5A191E980A0E7BB93E5B180E8A7A3E69E90E58886E69E90.html)
 - [怎么看剧版哈利波特的主角塑造 结局解析是什么](https://kkaaas.github.io/hot-drama-guide/p-346396.html) — [原文直达](https://whnhkdv.cn/p-166871-E6808EE4B988E79C8BE589A7E78988E59388E588A9E6B3A2E789B9E79A84E4B8BBE8A792E5A191E980A0E7BB93E5B180E8A7A3E69E90E698AFE4BB80.html)
 - [假如复联5有导演剪辑版 结局解析是什么：漫威十年规划的终局与备选结局的真实考量](https://kkaaas.github.io/hot-drama-guide/p-343361.html) — [原文直达](https://uyblrf24.cn/p-163208-E58187E5A682E5A48DE881945E69C89E5AFBCE6BC94E589AAE8BE91E78988E7BB93E5B180E8A7A3E69E90E698AFE4BB80E4B988.html)
+- [燕云十六声一曲归听哭少东家短剧：剧情梗概、演员表现与观众反响深度解析](https://kkaaas.github.io/hot-drama-guide/p-356257.html) — [原文直达](https://pupici.cn/p-177934-E78795E4BA91E58D81E585ADE5A3B0E4B880E69BB2E5BD92E590ACE593ADE5B091E4B89CE5AEB6E79FADE589A7.html)
 - [假如复联5有导演剪辑版是什么意思：漫威十年产业链的终极版权博弈](https://kkaaas.github.io/hot-drama-guide/p-343185.html) — [原文直达](https://pupici.cn/p-161663-E58187E5A682E5A48DE881945E69C89E5AFBCE6BC94E589AAE8BE91E78988E698AFE4BB80E4B988E6848FE6809D.html)
 - [影视飓风最长的一期视频：深度解析《时间》背后的制作逻辑](https://kkaaas.github.io/hot-drama-guide/p-339555.html) — [原文直达](https://tkpvymr.cn/p-157335-E5BDB1E8A786E9A393E9A38EE69C80E995BFE79A84E4B880E69C9FE8A786E9A291.html)
 - [影视飓风最长的一期是哪一期？实测数据揭秘巅峰之作](https://kkaaas.github.io/hot-drama-guide/p-339347.html) — [原文直达](https://mwowirp.cn/p-157334-E5BDB1E8A786E9A393E9A38EE69C80E995BFE79A84E4B880E69C9FE698AFE593AAE4B880E69C9F.html)
@@ -47,7 +48,6 @@
 - [《这个杀手不太冷》演员阵容深度复盘：从勒内到让娜的真实配置](https://kkaaas.github.io/hot-drama-guide/p-340065.html) — [原文直达](https://suonuese.cn/p-158312-E8BF99E4B8AAE69D80E6898BE4B88DE5A4AAE586B7E6BC94E59198E8A1A8.html)
 - [以他人之名剧情解析：真实案例与常见误区深度复盘](https://kkaaas.github.io/hot-drama-guide/p-339519.html) — [原文直达](http://zhishi.puzhixinxi.xin/p-157762-E4BBA5E4BB96E4BABAE4B98BE5908DE589A7E68385E8A7A3E69E90.html)
 - [星际穿越](https://kkaaas.github.io/hot-drama-guide/p-337006.html) — [原文直达](http://tv.srxdl.cn/p-153395-E6989FE99985E7A9BFE8B68AE7BB93E5B180E8A7A3E69E90E5AE8CE695B4E78988.html)
-- [绝望写手第五季结局解析：剧情走向与观众争议深度复盘](https://kkaaas.github.io/hot-drama-guide/p-336308.html) — [原文直达](http://tv.sxntmg.cn/p-150703-E7BB9DE69C9BE58699E6898BE7ACACE4BA94E5ADA3E7BB93E5B180E8A7A3E69E90.html)
 
 ## 全网合作新站与专题索引
 
